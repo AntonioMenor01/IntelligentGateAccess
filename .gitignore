@@ -1,0 +1,27 @@
+# --- Seguridad ---
+config.py
+
+# --- Entorno Virtual ---
+venv/
+.venv/
+env/
+
+# --- Base de Datos (Para no subir tus datos reales) ---
+*.db
+backend/*.db
+
+# --- Archivos de Visión e IA ---
+capturas/
+# Si el modelo pesa mucho (>50MB), podrías ignorarlo, pero para este proyecto
+# te recomiendo subirlo a menos que sea muy grande.
+# models/best.pt 
+
+# --- Archivos temporales de Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# --- Sistema Operativo ---
+.DS_Store
+Thumbs.db

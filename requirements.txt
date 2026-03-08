@@ -1,0 +1,10 @@
+# IA y Visión
+ultralytics
+easyocr
+opencv-python
+
+# Comunicación y Utilidades
+requests
+
+matplotlib
+pandas

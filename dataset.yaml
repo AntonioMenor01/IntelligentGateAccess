@@ -1,0 +1,7 @@
+path: ./data          # Directorio raíz del dataset
+train: images         # Carpeta de entrenamiento (relativa a path)
+val: images           # Carpeta de validación (usaremos la misma para empezar)
+
+# Clases
+names:
+  0: license_plate
